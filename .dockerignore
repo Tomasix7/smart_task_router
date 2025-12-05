@@ -1,0 +1,51 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# Python кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Логи
+*.log
+logger.log
+web.log
+tunnel.log
+
+# Переменные окружения (будут передаваться через docker run -e)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Документация
+README.md
+*.md
+
+# Тестовые файлы (исключаем для уменьшения размера образа)
+test_*.py
+debug_test.py
+quick_test.py
+
+# Дополнительные файлы для исключения
+*.md
+HEROKU_DEPLOY.md
+TELEGRAM_SETUP.md
+docker-compose.yml
+

@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  task-router:
+    build: .
+    container_name: smart_task_router
+    restart: unless-stopped
+    env_file:
+      - .env
+    # Порты нужны только для webhook режима
+    # Если используете polling (по умолчанию), порты не нужны
+    # Раскомментируйте, если используете webhook в Docker:
+    # ports:
+    #   - "8000:8000"
+    volumes:
+      # Монтируем логи для отладки (опционально)
+      - ./logs:/app/logs
+    # Команда запуска Telegram-бота
+    # Режим работы определяется переменной WEBHOOK_URL:
+    # - Если WEBHOOK_URL установлена → webhook режим
+    # - Если WEBHOOK_URL не установлена → polling режим (по умолчанию)
+    command: python telegram_bot.py
+
