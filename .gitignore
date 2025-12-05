@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Environments
+.env
+*.env
+env/
+venv/
+venv*/
+ENV/
+.venv/
+.venv*/
+
+# Byte-compiled / cache
+.python-version
+.cache/
+pytest_cache/
+coverage/
+coverage.xml
+htmlcov/
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
+*.img
+*.bak
+
+# Heroku
+heroku.yml~
+
+# Windows noise
+desktop.ini
+
+# Local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Node (если вдруг появится фронт)
+node_modules/
+
+# Build dirs
+build/
+dist/
+
+#other
+exDockerfile.txt
+HEROKU_CMD_COMMANDS.md
+HEROKU_DEPLOY.md
+HEROKU_SIZE_OPTIMIZATION.md
+TELEGRAM_SETUP.md
+CHECK_DOCKER.md
